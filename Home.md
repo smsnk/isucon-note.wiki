@@ -52,6 +52,8 @@ slow_query_log_file = /var/log/mysql/mysql-slow.log
 long_query_time = 0
 ```
 
+`systemctl reload mysql` で設定を反映する
+
 ### スロークエリログの集計
 
 ```sh
