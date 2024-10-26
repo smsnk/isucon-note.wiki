@@ -9,7 +9,7 @@ ISUCONドキュメント
 |[ISUNARABE][isunarabe]              |ISUNARABE特有の操作等       |
 
 [local-setup]: https://github.com/smsnk/isucon-note/wiki/%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%AB%E3%81%AE%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97
-[init]: https://github.com/smsnk/isucon-note/wiki/%E5%88%9D%E5%9B%9E%E4%BD%9C%E6%A5%AD
+[init]: https://github.com/smsnk/isucon-note/wiki/%E5%88%9D%E6%9C%9F%E5%8C%96
 [metrics]: https://github.com/smsnk/isucon-note/wiki/%E8%A8%88%E6%B8%AC
 [util]: https://github.com/smsnk/isucon-note/wiki/%E3%83%A6%E3%83%BC%E3%83%86%E3%82%A3%E3%83%AA%E3%83%86%E3%82%A3
 [isunarabe]: https://github.com/smsnk/isucon-note/wiki/ISUNARABE
